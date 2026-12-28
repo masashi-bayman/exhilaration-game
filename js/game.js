@@ -154,6 +154,7 @@
     G.combo = 0; G.comboTimer = 0; G.comboBest = 0;
     G.totalSmashed = 0; G.maxBallsSeen = 1; G.perfectCount = 0;
     G.gauge = 0; G.burst = 0; G.burstUsed = 0; G.burstScore = 0;
+    G.burstReadyNotified = false;   // 前のプレイの「満タン」を持ち越すと自動 BURST が出なくなる
     G.timeScale = 1; G.elapsed = 0;
     G.guardWindow = 0; G.guardCd = 0; G.guardFlash = 0;
     G.hype = 0; G.newBest = false;
